@@ -1,0 +1,50 @@
+# Mathematik
+
+Wir haben gegeben einen Kreis mit dem Durchmesser <img src="http://latex.codecogs.com/gif.latex?d=0.75" border="0"/>. Daraus folgt ohne große Probleme <img src="http://latex.codecogs.com/gif.latex?d/2=r=0.375" border="0"/>.
+
+Wir wissen, dass der Stamm ein Kreis ist. Um jetzt Koordinaten darauf berechnen zu können ist es hilfreich, diesen als Funktion darzustellen. Der einfachheitshalber ist es schneller gemacht, nur einen Halbkreis zu machen. Das ist aber kein Problem, weil man das schnell an a und b anpassen kann:
+
+Um einen Punkt auf einen Kreis zu berechnen, kann man den Satz des Pythagoras verwenden:
+<img src="http://latex.codecogs.com/gif.latex?a^2+b^2=c^2" border="0"/><br>
+In unserem Fall können wir die Funktion umschreiben in:<br>
+<img src="http://latex.codecogs.com/gif.latex?r=\sqrt{x^2+y^2}" border="0"/><br>
+nach einigen umformen kommen wir dann auf:<br>
+<img src="http://latex.codecogs.com/gif.latex?f(x)=y=\sqrt{r^2-x^2}" border="0"/><br>
+Diese Funktion gibt uns jetzt also für jedes x einen y-Wert, der auf dem Kreis liegt. Da der Mittelpunkt des Kreises auf dem Ursprung liegt, muss man noch im Hinterkopf behalten, dass <img src="http://latex.codecogs.com/gif.latex?a=2x" border="0"/> und <img src="http://latex.codecogs.com/gif.latex?b=2f(x)" border="0"/> definiert ist.
+
+Wenn wir das nun in die Funktion einsetzten, die die Tragfähigkeit ermittelt, dann erhalten wir:<br>
+<img src="http://latex.codecogs.com/gif.latex?T(x)=a*b^2=2x*(2f(x))^2=2x*(2\sqrt{r^2-x^2})^2" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 2x*(4*(r^2-x^2))" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 2x(4r^2-4x^2)" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 8xr^2-8x^3" border="0"/><br>
+
+Um hier nun den Hochpunkt zu ermitteln müssen wir <img src="http://latex.codecogs.com/gif.latex?T(x)" border="0"/> noch ableiten:
+
+<img src="http://latex.codecogs.com/gif.latex?T'(x)=8r^2-24x^2" border="0"/><br>
+
+Das jetzt = 0 setzten:
+
+<img src="http://latex.codecogs.com/gif.latex?T'(x)=0=8r^2-24x^2" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 8r^2=24x^2" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow x=\frac{r}{\sqrt{3}}" border="0"/><br>
+
+
+Diesen Wert können wir nun in die Anfangsfunktion <img src="http://latex.codecogs.com/gif.latex?T(x)" border="0"/> einsetzen:<br>
+<img src="http://latex.codecogs.com/gif.latex?T\left(\frac{r}{\sqrt{3}}\right) =\frac{8r^3}{\sqrt{3}}-8\left(\frac{r}{\sqrt{3}}\right)^3" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow\frac{8r^3}{\sqrt{3}}-\frac{8r^3}{3\sqrt{3}}" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 16\frac{r^3}{3\sqrt{3}}" border="0"/><br>
+
+Also, was können wir jetzt damit anfangen? Diese Formel ermöglicht uns für jeden Radius die entsprechende Tragkraft zu berechnen. Setzten wir also den anfänglichen Durchmesser bzw. den Radius ein, so erhalten wir:<br>
+<img src="http://latex.codecogs.com/gif.latex?\Rightarrow 16\frac{0.375^3}{3\sqrt{3}}\approx 0.16238" border="0"/><br>
+
+
+### Optional
+
+<img src="http://latex.codecogs.com/gif.latex?f\left(\frac{r}{\sqrt{3}}\right)= \sqrt{r^2-\left(\frac{r}{\sqrt{3}}\right)^2}" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow \sqrt{r^2-\frac{r^2}{3}}" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow \sqrt{\frac{2r^2}{3}}" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow \sqrt{2}\frac{r}{\sqrt{3}}" border="0"/><br>
+
+Das heißt für uns, dass der Punkt im ersten Quadrant bei <br>
+<img src="http://latex.codecogs.com/gif.latex?P\left(\frac{r}{\sqrt{3}}\middle|\sqrt{2}\frac{r}{\sqrt{3}}\right)" border="0"/><br>
+Da wir uns nun 
