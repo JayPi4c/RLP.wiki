@@ -10,6 +10,10 @@ In unserem Fall können wir die Funktion umschreiben in:<br>
 <img src="http://latex.codecogs.com/gif.latex?r=\sqrt{x^2+y^2}" border="0"/><br>
 nach einigen umformen kommen wir dann auf:<br>
 <img src="http://latex.codecogs.com/gif.latex?f(x)=y=\sqrt{r^2-x^2}" border="0"/><br>
+
+![Kreis](https://user-images.githubusercontent.com/32594337/77536293-69f77500-6e9c-11ea-9495-e878628ac742.png)<br>
+
+
 Diese Funktion gibt uns jetzt also für jedes x einen y-Wert, der auf dem Kreis liegt. Da der Mittelpunkt des Kreises auf dem Ursprung liegt, muss man noch im Hinterkopf behalten, dass <img src="http://latex.codecogs.com/gif.latex?a=2x" border="0"/> und <img src="http://latex.codecogs.com/gif.latex?b=2f(x)" border="0"/> definiert ist.
 
 Wenn wir das nun in die Funktion einsetzten, die die Tragfähigkeit ermittelt, dann erhalten wir:<br>
@@ -27,17 +31,20 @@ Das jetzt = 0 setzten:
 <img src="http://latex.codecogs.com/gif.latex?T'(x)=0=8r^2-24x^2" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 8r^2=24x^2" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow x=\frac{r}{\sqrt{3}}" border="0"/><br>
-
+![Ableitung und Nullstelle](https://user-images.githubusercontent.com/32594337/77537326-2b62ba00-6e9e-11ea-9891-98de35e207ee.png)<br>
 
 Diesen Wert können wir nun in die Anfangsfunktion <img src="http://latex.codecogs.com/gif.latex?T(x)" border="0"/> einsetzen:<br>
 <img src="http://latex.codecogs.com/gif.latex?T\left(\frac{r}{\sqrt{3}}\right) =\frac{8r^3}{\sqrt{3}}-8\left(\frac{r}{\sqrt{3}}\right)^3" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow\frac{8r^3}{\sqrt{3}}-\frac{8r^3}{3\sqrt{3}}" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 16\frac{r^3}{3\sqrt{3}}" border="0"/><br>
 
+![Hochpunkt](https://user-images.githubusercontent.com/32594337/77537357-3e758a00-6e9e-11ea-8071-48ce89550fba.png)<br>
+
+
 Also, was können wir jetzt damit anfangen? Diese Formel ermöglicht uns für jeden Radius die entsprechende Tragkraft zu berechnen. Setzten wir also den anfänglichen Durchmesser bzw. den Radius ein, so erhalten wir:<br>
 <img src="http://latex.codecogs.com/gif.latex?\Rightarrow 16\frac{0.375^3}{3\sqrt{3}}\approx 0.16238" border="0"/><br>
 
-
+Auf GeoGebra kannst du das ganze nochmal selbst genauer inspizieren: [Sketch](https://www.geogebra.org/classic/sxcnex4t)
 ### Optional
 
 <img src="http://latex.codecogs.com/gif.latex?f\left(\frac{r}{\sqrt{3}}\right)= \sqrt{r^2-\left(\frac{r}{\sqrt{3}}\right)^2}" border="0"/><br>
