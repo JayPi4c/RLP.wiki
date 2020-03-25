@@ -9,32 +9,32 @@ Um einen Punkt auf einen Kreis zu berechnen, kann man den Satz des Pythagoras ve
 In unserem Fall können wir die Funktion umschreiben in:<br>
 <img src="http://latex.codecogs.com/gif.latex?r=\sqrt{x^2+y^2}" border="0"/><br>
 nach einigen umformen kommen wir dann auf:<br>
-<img src="http://latex.codecogs.com/gif.latex?f(x)=y=\sqrt{r^2-x^2}" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?f_r(x)=y=\sqrt{r^2-x^2}" border="0"/><br>
 
 ![Kreis](https://user-images.githubusercontent.com/32594337/77536293-69f77500-6e9c-11ea-9495-e878628ac742.png)<br>
 
 
-Diese Funktion gibt uns jetzt also für jedes x einen y-Wert, der auf dem Kreis liegt. Da der Mittelpunkt des Kreises auf dem Ursprung liegt, muss man noch im Hinterkopf behalten, dass <img src="http://latex.codecogs.com/gif.latex?a=2x" border="0"/> und <img src="http://latex.codecogs.com/gif.latex?b=2f(x)" border="0"/> definiert ist.
+Diese Funktion gibt uns jetzt also für jedes x einen y-Wert, der auf dem Kreis liegt. Da der Mittelpunkt des Kreises auf dem Ursprung liegt, muss man noch im Hinterkopf behalten, dass <img src="http://latex.codecogs.com/gif.latex?a=2x" border="0"/> und <img src="http://latex.codecogs.com/gif.latex?b=2f_r(x)" border="0"/> definiert ist.
 
 Wenn wir das nun in die Funktion einsetzten, die die Tragfähigkeit ermittelt, dann erhalten wir:<br>
-<img src="http://latex.codecogs.com/gif.latex?T(x)=a*b^2=2x*(2f(x))^2=2x*(2\sqrt{r^2-x^2})^2" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?T_r(x)=a*b^2=2x*(2f_r(x))^2=2x*(2\sqrt{r^2-x^2})^2" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 2x*(4*(r^2-x^2))" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 2x(4r^2-4x^2)" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 8xr^2-8x^3" border="0"/><br>
 
-Um hier nun den Hochpunkt zu ermitteln müssen wir <img src="http://latex.codecogs.com/gif.latex?T(x)" border="0"/> noch ableiten:
+Um hier nun den Hochpunkt zu ermitteln müssen wir <img src="http://latex.codecogs.com/gif.latex?T_r(x)" border="0"/> noch ableiten:
 
-<img src="http://latex.codecogs.com/gif.latex?T'(x)=8r^2-24x^2" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?T'_r(x)=8r^2-24x^2" border="0"/><br>
 
 Das jetzt = 0 setzten:
 
-<img src="http://latex.codecogs.com/gif.latex?T'(x)=0=8r^2-24x^2" border="0"/><br>
+<img src="http://latex.codecogs.com/gif.latex?T'_r(x)=0=8r^2-24x^2" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 8r^2=24x^2" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow x=\frac{r}{\sqrt{3}}" border="0"/><br>
 ![Ableitung und Nullstelle](https://user-images.githubusercontent.com/32594337/77537326-2b62ba00-6e9e-11ea-9891-98de35e207ee.png)<br>
 
-Diesen Wert können wir nun in die Anfangsfunktion <img src="http://latex.codecogs.com/gif.latex?T(x)" border="0"/> einsetzen:<br>
-<img src="http://latex.codecogs.com/gif.latex?T\left(\frac{r}{\sqrt{3}}\right) =\frac{8r^3}{\sqrt{3}}-8\left(\frac{r}{\sqrt{3}}\right)^3" border="0"/><br>
+Diesen Wert können wir nun in die Anfangsfunktion <img src="http://latex.codecogs.com/gif.latex?T_r(x)" border="0"/> einsetzen:<br>
+<img src="http://latex.codecogs.com/gif.latex?T_r\left(\frac{r}{\sqrt{3}}\right) =\frac{8r^3}{\sqrt{3}}-8\left(\frac{r}{\sqrt{3}}\right)^3" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow\frac{8r^3}{\sqrt{3}}-\frac{8r^3}{3\sqrt{3}}" border="0"/><br>
 <img src="http://latex.codecogs.com/gif.latex?\Leftrightarrow 16\frac{r^3}{3\sqrt{3}}" border="0"/><br>
 
