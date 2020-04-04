@@ -1,5 +1,23 @@
 # Mathematik
 
+
+## Binomial-Koeffizienzten
+
+<img src="http://latex.codecogs.com/gif.latex?P^n_w(X=a)={n\choose a}*w^a*(1-w)^{n-a}" border="0"/><br>
+Jetzt versuchen wir mal für w  p einzusetzten und für a k:<br>
+<img src="http://latex.codecogs.com/gif.latex?P^n_p(X=k)={n\choose k}*p^k*(1-p)^{n-k}" border="0"/><br>
+Das sieht ja schon mal gut aus. Was passiert nun, wenn wir stattdessen 1-p und n-k einsetzten für w und a?<br>
+<img src="http://latex.codecogs.com/gif.latex?P^n_{1-p}(X=n-k)={n\choose n-k}*(1-p)^{n-k}*(1-(1-p))^{n-(n-k)}" border="0"/><br>
+Das können wir nun vereinfachen und erhalten:<br>
+<img src="http://latex.codecogs.com/gif.latex?P^n_{1-p}(X=n-k)={n\choose k}*(1-p)^{n-k}*p^k" border="0"/><br>
+Und da in einem Produkt die Reihenfolge der Faktoren keine Rolle spielt können wir nun ohne Probleme sagen:<br>
+<img src="http://latex.codecogs.com/gif.latex?P^n_{1-p}(X=n-k)={n\choose k}*(1-p)^{n-k}*p^k=P^n_p(X=k)" border="0"/><br>
+
+
+
+
+## Kreis in Stamm
+
 Wir haben gegeben einen Kreis mit dem Durchmesser <img src="http://latex.codecogs.com/gif.latex?d=0.75" border="0"/>. Daraus folgt ohne große Probleme <img src="http://latex.codecogs.com/gif.latex?d/2=r=0.375" border="0"/>.
 
 Wir wissen, dass der Stamm ein Kreis ist. Um jetzt Koordinaten darauf berechnen zu können ist es hilfreich, diesen als Funktion darzustellen. Der einfachheitshalber ist es schneller gemacht, nur einen Halbkreis zu machen. Das ist aber kein Problem, weil man das schnell an a und b anpassen kann:
